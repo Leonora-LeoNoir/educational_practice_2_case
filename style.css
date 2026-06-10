@@ -19,3 +19,20 @@ button {
   background: linear-gradient(to bottom, #f36a6f, git a#caaba2);
   font-size: 1.2rem;
 }
+#result {
+  font-size: 3rem;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: background 0.3s;
+  background-color: red; /* Начальный цвет для нуля */
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+#message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: white;
+}
