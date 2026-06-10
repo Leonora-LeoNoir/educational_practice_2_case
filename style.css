@@ -7,3 +7,15 @@ body {
   background: linear-gradient(135deg, #3a6683, #c45da7);
   font-family: sans-serif;
 }
+.container {
+  text-align: center;
+}
+button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: linear-gradient(to bottom, #f36a6f, git a#caaba2);
+  font-size: 1.2rem;
+}
