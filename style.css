@@ -16,7 +16,7 @@ button {
   border: none;
   border-radius: 5px;
   cursor: pointer;
-  background: linear-gradient(to bottom, #f36a6f, git a#caaba2);
+  background: linear-gradient(to bottom, #f36a6f, #caaba2);
   font-size: 1.2rem;
 }
 #result {
